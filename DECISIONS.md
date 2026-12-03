@@ -11,3 +11,6 @@ If the owner says something new that contradicts a line, the owner wins: update 
 - Keep the owner's personal name off customer-facing pages.
 - Secrets never in chat or in a repo; keys live only in the owner's private Drive folder; Cloudflare secrets are typed in by the owner.
 - Claude publishes (pushes) changes itself so the owner doesn't have to (owner's no-upkeep rule).
+
+## Purpose
+- Our first app/extension together; the owner hopes to make money with it too (owner, 3 Dec 2026).
