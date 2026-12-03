@@ -23,3 +23,11 @@ around everything (artwork, letters, numbers), about 10-15 px at screen size (~3
 light/dark versions.
 
 Kaizen (owner, 3 Dec 2026: "get better via baby steps"): before suggesting anything, read DECISIONS.md and never re-propose what it lists; before a job, read the LESSONS.md lines that touch it. Decisions are added only in the owner's words; add a lesson whenever a mistake costs a round of fixes.
+
+Gold standard (owner, 3 Dec 2026, about the Wind Timer: "Saying I love it is a huge understatement ... so that we can
+always aspire to achieve this level of simply elegant sophistication"). Aim for it in every design:
+the object itself is the control (no needless buttons or menus); a real-world object people already know; every touch
+answered at once by sound, vibration and sight together; the state readable at a glance without reading; universal
+signs (green go, amber careful, red stop); short physical sounds chosen by the owner by ear (send a sound file or
+picture before going live); calm everywhere else; forgiving; small and self-made. Full notes:
+https://github.com/gordo007/wind-timer/blob/main/DESIGN-NOTES.md
