@@ -21,3 +21,5 @@ Design rule for print/product art (owner, 18 Nov): every design gets a thin WHIT
 around everything (artwork, letters, numbers), about 10-15 px at screen size (~30 px on a
 4000 px print file), so ONE design works on both dark and light products. No separate
 light/dark versions.
+
+Kaizen (owner, 3 Dec 2026: "get better via baby steps"): before suggesting anything, read DECISIONS.md and never re-propose what it lists; before a job, read the LESSONS.md lines that touch it. Decisions are added only in the owner's words; add a lesson whenever a mistake costs a round of fixes.
