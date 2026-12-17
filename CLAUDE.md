@@ -32,3 +32,6 @@ answered at once by sound, vibration and sight together; the state readable at a
 signs (green go, amber careful, red stop); short physical sounds chosen by the owner by ear (send a sound file or
 picture before going live); calm everywhere else; forgiving; small and self-made. Full notes:
 https://github.com/gordo007/wind-timer/blob/main/DESIGN-NOTES.md
+
+Step by step (owner, 17 Dec 2026: "STep by step meand just that"): give exactly ONE step per message and wait for the owner's answer or screenshot before the next. Never a list of 15 steps.
+App releases (owner, 17 Dec 2026: "update your testing procedure to catch EVERYTHING"): before ANY app build or store upload, do every check in https://github.com/gordo007/gordorio/blob/main/tools/APP-RELEASE-CHECKLIST.md . One build and one owner test per release.

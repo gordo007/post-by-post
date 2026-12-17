@@ -14,3 +14,7 @@ If the owner says something new that contradicts a line, the owner wins: update 
 
 ## Purpose
 - Our first app/extension together; the owner hopes to make money with it too (owner, 3 Dec 2026).
+
+## Across all projects (17 Dec 2026)
+- "STep by step meand just that" (owner, 17 Dec 2026): one step per message, wait for the answer.
+- "update your tetsing procedute to catch EVERYHINTH" (owner, 17 Dec 2026): no app goes to the store without the full checklist in gordorio/tools/APP-RELEASE-CHECKLIST.md.
